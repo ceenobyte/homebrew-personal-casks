@@ -1,6 +1,6 @@
 cask "qownnotes" do
-  version "26.11.12"
-  sha256 "21d042841a1dc293723fa7213978657e29edeb4ca44a0e9f3a086783f37d5067"
+  version "26.12.1"
+  sha256 "2e7b5db06b75af10ba15748778d20b56e721e3e52386e56ca63898535b5606ec"
 
   url "https://github.com/pbek/QOwnNotes/releases/download/v#{version}/QOwnNotes.dmg"
   name "QOwnNotes"
